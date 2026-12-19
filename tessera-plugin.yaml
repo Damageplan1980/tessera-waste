@@ -53,3 +53,7 @@ tiles:
 cards:
   # A tap on the tile: the coming collections of five weeks, named as on the tile.
   - { id: upcoming, name: card_name }
+
+bar_items:
+  # The collection of today (until the tile's hour) or tomorrow, named as on the tile; its icon alone says which bin.
+  - { id: next, label: bar_next, icon: recycle, example: bar_example }
